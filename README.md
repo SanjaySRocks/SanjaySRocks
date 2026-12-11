@@ -4,7 +4,7 @@
 ## About Me
 
 - 👀 I’m a DevOps Engineer
-- 🌱 I’m currently exploring <strong>Kubernetes</strong>
+- 🌱 I’m currently exploring <strong>DevOps AI</strong>
 - 💞️ I’m looking to contribute to open source projects...
 - 📫 Available for Work.
 
